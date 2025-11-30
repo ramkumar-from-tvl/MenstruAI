@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+crewai
+crewai-tools
+masumi
+pydantic
+python-multipart
+httpx
+streamlit
+pandas
+plotly
+requests
+asyncio-tools
+google-generativeai

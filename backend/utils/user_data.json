@@ -1,0 +1,311 @@
+{
+  "user_profile": {
+    "name": "TestUser",
+    "cycle_length": 28,
+    "last_period_date": "2025-11-15",
+    "goals": [
+      "reduce_cramps",
+      "improve_energy"
+    ],
+    "wearable_connected": true,
+    "wallet_balance": 430,
+    "created_at": "2025-11-29T23:23:32.274455",
+    "updated_at": "2025-11-30T01:00:53.522098"
+  },
+  "agent_payments": [
+    {
+      "agent_name": "Clinical Sentinel Agent",
+      "amount": 5,
+      "description": "risk_assessment service from Clinical Sentinel Agent",
+      "timestamp": "2025-11-30T00:38:48.062802",
+      "remaining_balance": 495
+    },
+    {
+      "agent_name": "Functional Nutritionist Agent",
+      "amount": 5,
+      "description": "cycle_synced_nutrition service from Functional Nutritionist Agent",
+      "timestamp": "2025-11-30T00:38:51.642238",
+      "remaining_balance": 490
+    },
+    {
+      "agent_name": "Clinical Sentinel Agent",
+      "amount": 5,
+      "description": "risk_assessment service from Clinical Sentinel Agent",
+      "timestamp": "2025-11-30T00:43:56.019004",
+      "remaining_balance": 485
+    },
+    {
+      "agent_name": "Functional Nutritionist Agent",
+      "amount": 5,
+      "description": "nutrition_advice service from Functional Nutritionist Agent",
+      "timestamp": "2025-11-30T00:43:59.688536",
+      "remaining_balance": 480
+    },
+    {
+      "agent_name": "Somatic Movement Coach",
+      "amount": 5,
+      "description": "movement_plan service from Somatic Movement Coach",
+      "timestamp": "2025-11-30T00:44:03.323141",
+      "remaining_balance": 475
+    },
+    {
+      "agent_name": "Clinical Sentinel Agent",
+      "amount": 5,
+      "description": "risk_assessment service from Clinical Sentinel Agent",
+      "timestamp": "2025-11-30T00:45:07.250085",
+      "remaining_balance": 470
+    },
+    {
+      "agent_name": "Functional Nutritionist Agent",
+      "amount": 5,
+      "description": "nutrition_advice service from Functional Nutritionist Agent",
+      "timestamp": "2025-11-30T00:45:11.021693",
+      "remaining_balance": 465
+    },
+    {
+      "agent_name": "Somatic Movement Coach",
+      "amount": 5,
+      "description": "movement_plan service from Somatic Movement Coach",
+      "timestamp": "2025-11-30T00:45:14.669941",
+      "remaining_balance": 460
+    },
+    {
+      "agent_name": "Clinical Sentinel Agent",
+      "amount": 5,
+      "description": "risk_assessment service from Clinical Sentinel Agent",
+      "timestamp": "2025-11-30T00:46:17.795831",
+      "remaining_balance": 455
+    },
+    {
+      "agent_name": "Functional Nutritionist Agent",
+      "amount": 5,
+      "description": "nutrition_advice service from Functional Nutritionist Agent",
+      "timestamp": "2025-11-30T00:46:21.410246",
+      "remaining_balance": 450
+    },
+    {
+      "agent_name": "Somatic Movement Coach",
+      "amount": 5,
+      "description": "movement_plan service from Somatic Movement Coach",
+      "timestamp": "2025-11-30T00:46:25.018131",
+      "remaining_balance": 445
+    },
+    {
+      "agent_name": "Clinical Sentinel Agent",
+      "amount": 5,
+      "description": "risk_assessment service from Clinical Sentinel Agent",
+      "timestamp": "2025-11-30T01:00:46.260074",
+      "remaining_balance": 440
+    },
+    {
+      "agent_name": "Functional Nutritionist Agent",
+      "amount": 5,
+      "description": "nutrition_advice service from Functional Nutritionist Agent",
+      "timestamp": "2025-11-30T01:00:49.954157",
+      "remaining_balance": 435
+    },
+    {
+      "agent_name": "Somatic Movement Coach",
+      "amount": 5,
+      "description": "movement_plan service from Somatic Movement Coach",
+      "timestamp": "2025-11-30T01:00:53.519361",
+      "remaining_balance": 430
+    }
+  ],
+  "session_logs": [
+    {
+      "action": "session_start",
+      "user_input": "I have terrible cramps and feel exhausted. What should I eat today?",
+      "wallet_balance": 500,
+      "timestamp": "2025-11-29T23:32:30.155932"
+    },
+    {
+      "action": "session_start",
+      "user_input": "I have terrible cramps and feel exhausted. What should I eat today?",
+      "wallet_balance": 500,
+      "timestamp": "2025-11-29T23:36:34.621134"
+    },
+    {
+      "action": "session_start",
+      "user_input": "I have terrible cramps and feel exhausted. What should I eat today?",
+      "wallet_balance": 500,
+      "timestamp": "2025-11-29T23:53:36.115586"
+    },
+    {
+      "action": "session_start",
+      "user_input": "I have cramps and feel exhausted. What should I eat?",
+      "wallet_balance": 500,
+      "timestamp": "2025-11-29T23:57:12.548675"
+    },
+    {
+      "action": "session_start",
+      "user_input": "I have terrible cramps and feel exhausted. What should I eat today?",
+      "wallet_balance": 500,
+      "timestamp": "2025-11-30T00:07:30.851744"
+    },
+    {
+      "action": "session_start",
+      "user_input": "I have cramps and feel exhausted. What should I eat today?",
+      "wallet_balance": 500,
+      "timestamp": "2025-11-30T00:16:09.444730"
+    },
+    {
+      "action": "session_start",
+      "user_input": "I have cramps and feel exhausted. What should I eat today?",
+      "wallet_balance": 500,
+      "timestamp": "2025-11-30T00:18:28.811246"
+    },
+    {
+      "action": "session_start",
+      "user_input": "feeling tired today, day 14 of my cycle",
+      "wallet_balance": 500,
+      "timestamp": "2025-11-30T00:38:27.987914"
+    },
+    {
+      "action": "session_start",
+      "user_input": "I have cramps and bloating on day 5 of my cycle, feeling low energy",
+      "wallet_balance": 500,
+      "timestamp": "2025-11-30T00:38:42.629180"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Clinical Sentinel Agent",
+      "service_type": "risk_assessment",
+      "payment_amount": 5,
+      "user_input": "Cramps, bloating, low energy on day 5 of cycle",
+      "timestamp": "2025-11-30T00:38:48.064458"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Functional Nutritionist Agent",
+      "service_type": "cycle_synced_nutrition",
+      "payment_amount": 5,
+      "user_input": "Cramps, bloating, low energy on day 5 of cycle",
+      "timestamp": "2025-11-30T00:38:51.644047"
+    },
+    {
+      "action": "session_start",
+      "user_input": "I have mild cramps on day 3 of my cycle",
+      "wallet_balance": 490,
+      "timestamp": "2025-11-30T00:41:59.334181"
+    },
+    {
+      "action": "session_start",
+      "user_input": "I have mild cramps on day 3 of my cycle",
+      "wallet_balance": 490,
+      "timestamp": "2025-11-30T00:43:50.913722"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Clinical Sentinel Agent",
+      "service_type": "risk_assessment",
+      "payment_amount": 5,
+      "user_input": "mild cramps on day 3 of my cycle",
+      "timestamp": "2025-11-30T00:43:56.021174"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Functional Nutritionist Agent",
+      "service_type": "nutrition_advice",
+      "payment_amount": 5,
+      "user_input": "mild cramps on day 3 of my cycle",
+      "timestamp": "2025-11-30T00:43:59.690882"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Somatic Movement Coach",
+      "service_type": "movement_plan",
+      "payment_amount": 5,
+      "user_input": "mild cramps on day 3 of my cycle",
+      "timestamp": "2025-11-30T00:44:03.325140"
+    },
+    {
+      "action": "session_start",
+      "user_input": "Feeling bloated and tired on day 20 of my cycle",
+      "wallet_balance": 475,
+      "timestamp": "2025-11-30T00:45:02.035839"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Clinical Sentinel Agent",
+      "service_type": "risk_assessment",
+      "payment_amount": 5,
+      "user_input": "Feeling bloated and tired on day 20 of my cycle",
+      "timestamp": "2025-11-30T00:45:07.252708"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Functional Nutritionist Agent",
+      "service_type": "nutrition_advice",
+      "payment_amount": 5,
+      "user_input": "Feeling bloated and tired on day 20 of my cycle",
+      "timestamp": "2025-11-30T00:45:11.023871"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Somatic Movement Coach",
+      "service_type": "movement_plan",
+      "payment_amount": 5,
+      "user_input": "Feeling bloated and tired on day 20 of my cycle",
+      "timestamp": "2025-11-30T00:45:14.671874"
+    },
+    {
+      "action": "session_start",
+      "user_input": "Feeling bloated and tired on day 20",
+      "wallet_balance": 460,
+      "timestamp": "2025-11-30T00:46:12.697692"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Clinical Sentinel Agent",
+      "service_type": "risk_assessment",
+      "payment_amount": 5,
+      "user_input": "Feeling bloated and tired on day 20",
+      "timestamp": "2025-11-30T00:46:17.797836"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Functional Nutritionist Agent",
+      "service_type": "nutrition_advice",
+      "payment_amount": 5,
+      "user_input": "Feeling bloated and tired on day 20",
+      "timestamp": "2025-11-30T00:46:21.412352"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Somatic Movement Coach",
+      "service_type": "movement_plan",
+      "payment_amount": 5,
+      "user_input": "Feeling bloated and tired on day 20",
+      "timestamp": "2025-11-30T00:46:25.020241"
+    },
+    {
+      "action": "session_start",
+      "wallet_balance": 445,
+      "timestamp": "2025-11-30T01:00:40.998502",
+      "input_hash": "78e804d900e8b100",
+      "input_length": 59
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Clinical Sentinel Agent",
+      "service_type": "risk_assessment",
+      "payment_amount": 5,
+      "timestamp": "2025-11-30T01:00:46.262450"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Functional Nutritionist Agent",
+      "service_type": "nutrition_advice",
+      "payment_amount": 5,
+      "timestamp": "2025-11-30T01:00:49.960671"
+    },
+    {
+      "action": "agent_hired",
+      "agent_name": "Somatic Movement Coach",
+      "service_type": "movement_plan",
+      "payment_amount": 5,
+      "timestamp": "2025-11-30T01:00:53.522078"
+    }
+  ]
+}
