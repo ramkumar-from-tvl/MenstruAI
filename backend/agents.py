@@ -14,7 +14,10 @@ logger = get_logger(__name__)
 # Configure Gemini LLM with the provided API key
 def get_gemini_llm():
     """Configure Gemini LLM for all agents using proper CrewAI format"""
-    gemini_api_key = os.getenv("GEMINI_API_KEY", "AIzaSyB6gYjQEt3oXJ7UHq8ZX8FxTxlxy6dejjc")
+    gemini_api_key = os.getenv("GEMINI_API_KEY")
+    
+    if not gemini_api_key:
+        raise ValueError("GEMINI_API_KEY environment variable is required")
     
     # Set environment variable that CrewAI expects for Gemini
     os.environ["GOOGLE_API_KEY"] = gemini_api_key
